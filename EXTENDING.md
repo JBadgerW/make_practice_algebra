@@ -282,6 +282,7 @@ python3 tests/test_adv_lesson_26.py         # Advanced Math Lesson 26: every sou
 python3 tests/test_adv_lesson_27.py         # Advanced Math Lesson 27: every source is reachable and checks with the deck's answer; values worked again exactly, forms by Lesson 20's rules
 python3 tests/test_adv_lesson_28.py         # Advanced Math Lesson 28: every source is reachable and checks with the deck's answer; factorials worked from the text, stories read back and rates and times put back by value and form
 python3 tests/test_adv_lesson_29.py         # Advanced Math Lesson 29: every source is reachable and checks with the deck's answer; values worked again (functions put in from the text), undefined exactly when the value is, one fraction
+python3 tests/test_adv_lesson_30.py         # Advanced Math Lesson 30: every source is reachable and checks with the deck's answer; vectors the book's way or exactly; proofs replayed row by row (30.6 in the deck's order too); combos remade
 python3 tests/test_graphs.py                 # graphs: clipping, and a cetz sample compiles
 python3 tests/test_perf.py                   # a frame stays under 15 ms, with the real banks and 1000 made-up ones
 python3 tests/bench_banks.py NEW_BANK        # ms a problem; a new bank should be under 100
